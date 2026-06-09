@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Toidicode.com javascript</title>
+</head>
+
+<body>
+    <div>Lập trình web</div>
+    <ul>
+        <li class="a1">Học HTML</li>
+        <li id="b1" style="background: red;">Học CSS</li>
+        <li class="a1">Học javascript</li>
+        <li class="b1">Học jquery</li>
+    </ul>
+    
+    <script type="text/javascript">
+        //tìm đến thẻ HTML có id = b1 và lấy thông số của thuộc tính background
+        var value = document.getElementById('b1').style.background;
+        //hiển thị ra giá trị
+        alert(value);
+    </script>
+</body>
+
+</html>

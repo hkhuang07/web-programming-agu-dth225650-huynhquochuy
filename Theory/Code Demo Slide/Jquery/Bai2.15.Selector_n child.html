@@ -1,0 +1,53 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tiêu đề</title>
+<script src="https://code.jquery.com/jquery-latest.js"></script>
+<script>
+$(function(){
+//chọn thẻ p là con thứ 3 của thẻ bất kỳ. Bắt đầu từ 1
+    $('p:nth-child(3)').css('background-color','#cccccc');
+});
+</script>
+</head>
+
+<body>
+    <p>Thành phần độc lập thứ nhất</p>
+    <p>Thành phần độc lập thứ 2</p>
+    <p>Thành phần độc lập thứ 3</p>
+    <p>Thành phần độc lập thứ 4</p>
+    <p>Thành phần độc lập thứ 5</p>
+    <p>Thành phần độc lập thứ 6</p>
+
+    <div>
+        <p>Thành phần thứ nhất</p>
+        <p>Thành phần thứ 2</p>
+        <p>Thành phần thứ 3</p>
+        <p>Thành phần thứ 4</p>
+        <p>Thành phần thứ 5</p>
+        <p>Thành phần thứ 6</p>
+    </div>
+
+    <div>
+        <h4>Thành phần thứ nhất</h4>
+        <div>Thành phần thứ 2</div>
+        <p>Thành phần thứ 3</p>
+        <p>Thành phần thứ 4</p>
+        <p>Thành phần thứ 5</p>
+        <p>Thành phần thứ 6</p>
+    </div>
+
+    <div>
+        <h4>Thành phần thứ nhất</h4>
+        <ul>
+            <li>ul cùng cấp với p, nên tất cả li bên trong đều được coi là thành phần thứ 2</li>
+            <li>ul cùng cấp với p, nên tất cả li bên trong đều được coi là thành phần thứ 2</li>
+        </ul>
+        <p>Thành phần thứ 3</p>
+        <p>Thành phần thứ 4</p>
+        <p>Thành phần thứ 5</p>
+        <p>Thành phần thứ 6</p>
+    </div>
+</body>
+</html>

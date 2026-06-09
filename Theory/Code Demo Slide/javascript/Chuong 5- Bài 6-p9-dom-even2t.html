@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Học javascript</title>
+</head>
+
+<body>
+    <div >Di chuột vào chữ Học javascript để xem kết quả</div>
+    <div id="jav" >Học javascript</div>
+    <script type="text/javascript">
+        //chọn thẻ có id = jav
+        var element = document.getElementById('jav');
+        //Thêm sự kiện
+        element.onmouseover = function (){
+            alert('Bạn vừa di chuột vào');
+        };
+    </script>
+</body>
+
+</html>

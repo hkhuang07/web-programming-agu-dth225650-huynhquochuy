@@ -1,0 +1,22 @@
+#menu {
+    width: 1000px;
+}
+
+#menu a {
+    display: block;
+    height: 40px;
+    width: 100px;
+    background-image: url(../images/hinh3.jpg);
+    background-repeat: no-repeat;
+    padding-top: 10px;
+    padding-left: 40px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 20px;
+    border: thin double black;
+}
+
+#menu a:hover {
+    background-image: url(../images/hinh4.jpg);
+}

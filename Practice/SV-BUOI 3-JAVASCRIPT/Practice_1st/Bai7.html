@@ -1,0 +1,115 @@
+﻿<html>
+
+<head>
+    <title>Kiểm tra form</title>
+    <script language="javascript">
+        function CheckForm() {
+            //Full name is requtired
+            if (f.txtHoTen.value == '') {
+                alert("Fullname can't empty!");
+                f.txtHoTen.forcus();
+                return false;
+            }
+            //Select year of birth
+            var d = new Date();
+            if (d.getFullYear() - f.optNamSinh.value < 16) {
+                alert('Year of birth invalid! Applicants must be 16 years of age or older ');
+                f.optNamSinh.forcus();
+                return false
+            }
+            //Select at least 1 form of work
+            if ((f.chkHinhThucToanTG.checked == false) && (f.chkHinhThucBanTG.checked == false)) {
+                alert("You must select at lease 1 form of work1!")
+                return false;
+            }
+            //If everything is valid, display infortmation on new window
+            DisplayInformation();
+            return true;
+            //Salary must be number
+            function CheckSalary() {
+                if (isNaN(f.txtMucLuong.value)) {
+                    alert('Salary must be number!');
+                    f.txtMucLuong.forcus();
+                    return false;
+                }
+                return true;
+            }
+        }
+
+        function DisplayInformation() {
+            var newWin = window.open('');
+            newWin.document.write('Thank you! Below is your registration information:');
+            newWin.document.write('<br/> Full Name: ' + f.txtHoTen.value);
+            newWin.document.write('<br/>Year of Birth: ' + f.optNamSinh.value);
+            newWin.document.write('<br/>Sex: ');
+            if (f.radGioiTinh[0].checked == true)
+                newWin.document.write(f.radGioiTinh[0].value);
+            else
+                newWin.document.write(f.radGioiTinh[1].value);
+
+            newWin.document.write('<br/>Required Salary: ' + f.txtMucLuong.value);
+            newWin.document.write('<br/> Form of working: ')
+            if (f.chkHinhThucToanTG.checked == true)
+                newWin.document.write(f.chkHinhThucBanTG.value);
+            if (f.chkHinhThucBanTG.checked == true)
+                newWin.document.write(f.chkHinhThucBanTG.value);
+            newWin.document.write('<br/>Additionaly information: ' + f.txtThongTin.value);
+        }
+    </script>
+</head>
+
+<body>
+    <form name="f">
+        <table border="0" cellpadding="5" cellspacing="0" width="498">
+            <tr>
+                <td colspan="2" align="center">THÔNG TIN ỨNG VIÊN </td>
+            </tr>
+            <tr>
+                <td>Họ tên</td>
+                <td><input type="text" size="28" name="txtHoTen" /></td>
+            </tr>
+            <tr>
+                <td>Năm sinh</td>
+                <td>
+                    <select name="optNamSinh">
+					<script language="Javascript">
+					var d = new Date();
+					for (i=d.getFullYear(); i>=1950; i--){
+						document.write('<option value="' + i + '">' + i + '</option>');
+					}
+					</script>
+				</select>
+                </td>
+            </tr>
+            <tr>
+                <td>Giới tính</td>
+                <td>
+                    <input type="radio" name="radGioiTinh" value="Nam" checked="true" />Nam
+                    <input type="radio" name="radGioiTinh" value="Nữ" />Nữ
+                </td>
+            </tr>
+            <tr>
+                <td>Mức lương đề nghị</td>
+                <td><input type="text" name="txtMucLuong" onchange="kiemtraluong();" /></td>
+            </tr>
+            <tr>
+                <td>Hình thức làm việc</td>
+                <td>
+                    <input type="checkbox" name="chkHinhThucToanTG" value="Toàn thời gian" />Toàn thời gian
+                    <input type="checkbox" name="chkHinhThucBanTG" value="Bán thời gian" />Bán thời gian
+                </td>
+            </tr>
+            <tr>
+                <td>Thông tin khác</td>
+                <td><textarea rows="4" cols="25" name="txtThongTin"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="button" value="Gửi" onclick="CheckForm();" />
+                    <input type="reset" value="Xóa" />
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</html>

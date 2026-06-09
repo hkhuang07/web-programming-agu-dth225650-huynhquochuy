@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Buổi 3 Bài 3</title>
+    <meta charset="utf-8">
+</head>
+
+<body>
+    <table border="0" align="center">
+        <tr>
+            <td>Select month and year:</td>
+            <td>
+                <select name="cboMonth">
+                    <option value="0">Month</option>
+                    <script type="text/javascript">
+                        for(var i = 1; i<=12; i++){
+                            document.write("<option value='"+i+"'>"+i+"</option>");
+                        }
+                    </script>
+                </select>
+                <select name="cboYear">
+                    <option value="0">Year</option>
+                    <script type="text/javascript">
+                        var today = new Date();
+                        var year = today.getFullYear();
+                        for(var i = 1970; i<=year;i++){
+                            document.write("<option value'"+i+"'>"+i+"</option>");
+                        }
+                    </script>
+                </select>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

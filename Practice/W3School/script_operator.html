@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<!-- 
+    Javascript operators are used to perform different types of mathematical and logical computations.
+
+    Examples:
+    The Assignment Operator = assigns values
+
+    The Addition Operator + adds values
+
+    The Multiplication Operator * multiplies values
+
+    The Comparison Operator > compares values
+
+    Types of JavaScript Operators
+    There are different types of JavaScript operators:
+
+    Arithmetic Operators
+    Assignment Operators
+    Comparison Operators
+    String Operators
+    Logical Operators
+    Bitwise Operators
+    Ternary Operators
+    Type Operators
+-->
+
+<body>
+
+    <h1>JavaScript Operators</h1>
+    <h2>The = Operator</h2>
+    <p id="demo1"></p>
+    <script>
+        let a = 10;
+        document.getElementById("demo1").innerHTML = a;
+    </script>
+
+    <h1>JavaScript Operators</h1>
+    <h2>The Assignment (=) Operator</h2>
+    <p id="demo2"></p>
+    <script>
+        // Assign the value 5 to x
+        let x = 5;
+        // Assign the value 2 to y
+        let y = 2;
+        // Assign the value x + y to z
+        let z = x + y;
+        // Display z
+        document.getElementById("demo2").innerHTML = "The sum of x + y is: " + z;
+    </script>
+
+    <h1>JavaScript Arithmetic</h1>
+    <h2>Arithmetic Operations</h2>
+    <p>A typical arithmetic operation takes two numbers (or expressions) and produces a new number.</p>
+    <p id="demo3"></p>
+    <script>
+        let var1 = 3;
+        let result1 = (100 + 50) * var1;
+        document.getElementById("demo3").innerHTML = result1;
+    </script>
+
+    <h1>JavaScript Arithmetic</h1>
+    <h2>The += Operator</h2>
+    <p id="demo4"></p>
+    <script>
+        var var2 = 10;
+        var2 += 5;
+        document.getElementById("demo4").innerHTML = var2;
+    </script>
+
+
+    <h1>JavaScript String Operators</h1>
+    <p>All conditional operators can be used on both numbers and strings.</p>
+    <p id="demo5"></p>
+    <script>
+        let text1 = "A";
+        let text2 = "B";
+        let result2 = text1 < text2;
+        document.getElementById("demo5").innerHTML = "Is A less than B? " + result2;
+    </script>
+
+    <h1>JavaScript String Operators</h1>
+    <p>Note that strings are compared alphabetically:</p>
+    <p id="demo6"></p>
+    <script>
+        let text3 = "20";
+        let text4 = "5";
+        let result3 = text3 < text4;
+        document.getElementById("demo6").innerHTML = "Is 20 less than 5? " + result3;
+    </script>
+
+
+    <h1>JavaScript String Operators</h1>
+    <h2>The + Operator</h2>
+    <p>The + operator concatenates (adds) strings.</p>
+
+    <p id="demo7"></p>
+
+    <script>
+        let text5 = "John";
+        let text6 = "Doe";
+        let text7 = text1 + " " + text2;
+        document.getElementById("demo7").innerHTML = text7;
+    </script>
+
+
+    <h1>JavaScript String Operators</h1>
+    <h2>The += Operator</h2>
+    <p>The assignment operator += can concatenate strings.</p>
+    <p id="demo8"></p>
+    <script>
+        let text8 = "What a very ";
+        text8 += "nice day";
+        document.getElementById("demo8").innerHTML = text8;
+    </script>
+
+    <h1>JavaScript String Operators</h1>
+    <h2>The + Operator</h2>
+    <p>Adding a number and a string, returns a string.</p>
+    <p id="demo9"></p>
+    <script>
+        let let1 = 5 + 5;
+        let let2 = "5" + 5;
+        let let3 = "Hello" + 5;
+        document.getElementById("demo9").innerHTML =
+            let1 + "<br>" + let2 + "<br>" + let3;
+    </script>
+
+</body>
+
+</html>

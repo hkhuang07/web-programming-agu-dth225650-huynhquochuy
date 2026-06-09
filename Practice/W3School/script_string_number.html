@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <!-- JavaScript Strings -->
+    <h2>JavaScript Strings</h2>
+    <p>You can use quotes inside a string, as long as they don't match the quotes surrounding the string:</p>
+    <p id="demo1"></p>
+    <script>
+        let answer1 = "It's alright";
+        let answer2 = "He is called 'Johnny'";
+        let answer3 = 'He is called "Johnny"';
+
+        document.getElementById("demo1").innerHTML =
+            answer1 + "<br>" +
+            answer2 + "<br>" +
+            answer3;
+    </script>
+
+    <!-- JavaScript Numbers -->
+    <h2>JavaScript Numbers</h2>
+    <p>Numbers can be written with, or without decimals:</p>
+    <p id="demo2"></p>
+    <script>
+        let x1 = 34.00;
+        let x2 = 34;
+        let x3 = 3.14;
+        document.getElementById("demo2").innerHTML =
+            x1 + "<br>" + x2 + "<br>" + x3;
+    </script>
+
+    <!-- JavaScript Numbers -->
+    <h2>JavaScript Numbers</h2>
+    <p>Extra large or extra small numbers can be written with scientific (exponential) notation:</p>
+    <p id="demo3"></p>
+    <script>
+        let y = 123e5;
+        let z = 123e-5;
+        document.getElementById("demo3").innerHTML =
+            y + "<br>" + z;
+    </script>
+
+    <!-- JavaScript BigInt -->
+    <h1>JavaScript BigInt</h1>
+    <p>A BigInt can not have decimals.</p>
+    <p id="demo4"></p>
+    <p>You cannot perform math between a BigInt type and a Number type.</p>
+    <script>
+        let x = BigInt("123456789012345678901234567890");
+        document.getElementById("demo4").innerHTML = x;
+    </script>
+
+    <!-- JavaScript Booleans -->
+    <h1>JavaScript Booleans</h1>
+    <p>Booleans can only have two values: true or false.</p>
+    <p id="demo5"></p>
+    <script>
+        let a = 5;
+        let b = 6;
+        document.getElementById("demo5").innerHTML = (a < b) + "<br>" + (a > b) + "<br>" + (a == b);
+    </script>
+
+    <!-- JavaScript Null and Undefined -->
+    <h1>JavaScript Null and Undefined</h1>
+    <p>Null is an assignment value. It can be assigned to a variable as a representation of no value:</p>
+    <p id="demo6"></p>
+    <script>
+        let car = null;
+        document.getElementById("demo6").innerHTML = car;
+    </script>
+
+    <!-- JavaScript Array -->
+    <h1>JavaScript Array</h1>
+    <p>An Array is a special variable, which can hold more than one value:</p>
+    <p id="demo7"></p>
+    <p id="demo8"></p>
+    <script>
+        let cars = ["Saab", "Volvo", "BMW"];
+        document.getElementById("demo7").innerHTML = cars;
+        document.getElementById("demo8").innerHTML = cars[0];
+    </script>
+
+    <!-- JavaScript Objects -->
+    <h1>JavaScript Objects</h1>
+    <p>Objects are variables too. But objects can contain many values:</p>
+    <p id="demo9"></p>
+    <script>
+        let xcar = {type:"Fiat", model:"500", color:"white"};
+        document.getElementById("demo9").innerHTML = xcar.type + " " + xcar.model + " " + xcar.color;
+    </script>
+
+    <!-- Type of Operators -->
+    <h1>JavaScript Type of Operators</h1>
+    <p>The typeof operator is used to determine the type of a variable:</p>
+    <p id="demo10"></p>
+    <script>
+        let d = 5;
+        let e = "Hello";
+        let f = true;
+        let g = {name: "John", age: 30};
+        let h = [1, 2, 3];
+        let i = null;
+        let j = new Date();
+        let k = BigInt("123456789012345678901234567890");
+        let l = Symbol("id");
+        let m ;
+        let n = "";
+
+        document.getElementById("demo10").innerHTML =
+            typeof d + "<br>" +
+            typeof e + "<br>" +
+            typeof f + "<br>" +
+            typeof g + "<br>" +
+            typeof h + "<br>" +
+            typeof i + "<br>" +
+            typeof j + "<br>" +
+            typeof k + "<br>" +
+            typeof l + "<br>" +
+            typeof m + "<br>" +
+            typeof n;
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+﻿
+<!DOCTYPE html>
+<html>
+	<head>			
+	</head>
+	<body>			
+		<button onclick="abc()">Click here</button>
+		<script>  
+			function abc(){         
+				var so1 = prompt("Nhập vào 1 số");				
+				var kq = (so1 % 2);							
+				switch(kq)
+				{
+					case 0:
+						document.write(so1 + " là số chẵn");
+						break;
+					case 1:
+						document.write(so1 + " là số lẽ");
+						break;
+					default:
+						document.write("Bạn nhập không phải số");
+						break;
+				}
+			}
+		</script>
+	</body>
+</html>
+
+
+

@@ -1,0 +1,19 @@
+﻿<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Tiêu đề</title>
+		<script src="https://code.jquery.com/jquery-latest.js"></script>
+		<script>
+		$(function(){
+		//thẻ div và p có css giống nhau. Nhưng thẻ p có thêm css là chữ màu đỏ
+			$('div').add($('p').css('color','red')).css('border','1px solid blue');
+		});
+		</script>
+	</head>
+
+	<body>
+		<div>Thành phần divdiv</div>
+		<p>Thành phần p</p>
+	</body>
+</html>

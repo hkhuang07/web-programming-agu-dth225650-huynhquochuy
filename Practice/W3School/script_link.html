@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script>
+    function myFunction1() {
+      document.getElementById("demo0").innerHTML = "Paragraph changed.";
+    }
+  </script>
+</head>
+
+<body>
+  <!-- Demo JavaScript in Head -->
+  <h2>Demo JavaScript in Head</h2>
+  <p id="demo0">A Paragraph</p>
+  <button type="button" onclick="myFunction1()">JS head</button>
+
+  <!-- Demo JavaScript in Body -->
+  <h2>Demo JavaScript in Body</h2>
+  <p id="demo1">A Paragraph</p>
+  <button type="button" onclick="myFunction2()">JS body</button>
+  <script>
+    function myFunction2() {
+      document.getElementById("demo1").innerHTML = "Paragraph changed.";
+    }
+  </script>
+
+  <!-- Demo External JavaScript -->
+  <h2>Demo External JavaScript</h2>
+  <p id="demo3">A Paragraph.</p>
+  <button type="button" onclick="myFunction3()">JS external</button>
+  <p>This example links to "myScript.js".</p>
+  <p>(myFunction is stored in "myScript.js")</p>
+  <script src="javascript.js"></script>
+
+
+  <!-- Demo External JavaScript -->
+  <h2>External JavaScript</h2>
+  <p id="demo">A Paragraph.</p>
+  <button type="button" onclick="myFunction()">Click Me</button>
+  <p>This example uses a full web URL to link to "myScript.js".</p>
+  <p>(myFunction is stored in "myScript.js")</p>
+
+  <script src="https://www.w3schools.com/js/myScript.js"></script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tiêu đề</title>
+<script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+  crossorigin="anonymous"></script>
+<script>
+$(function(){
+        //tìm thẻ html bất kỳ có class là test 
+        //--> định dạng css cho nó là đường kẻ 1px nét thẳng màu blue
+        $('.test').css('border','1px solid blue');
+});
+</script>
+</head>
+
+<body>
+   <div class="test"> An Giang</div>
+   <p class="test"> Long Xuyên </p>
+   <div>
+        <p>p thứ 1, bên trong thẻ div</p>
+        <p class="test">p thứ 2, bên trong thẻ div</p>
+   </div>
+</body>
+</html>
+

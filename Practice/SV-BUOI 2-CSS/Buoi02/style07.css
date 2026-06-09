@@ -1,0 +1,236 @@
+body {
+    font-family: Arial, Tahoma;
+    font-size: 12px;
+}
+
+
+/*ul {
+    list-style-image: url('../images/bullet_green.png');
+    width: 10px;
+    height: 10px;
+}*/
+
+h3 {
+    text-align: center;
+}
+
+
+/*CSS for div main*/
+
+#main {
+    width: 1000px;
+    padding: 0;
+    background-color: #FFEBCD;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: -0.2cm;
+}
+
+#head {
+    height: 180px;
+    background-image: url('../images/banner-hoa.jpg');
+}
+
+#head-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #FFFFFF;
+    height: 30px;
+    background-color: #00AA00;
+    line-height: 30px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#head-link2 {
+    float: left;
+    width: 180px;
+}
+
+#head-link3 {
+    float: left;
+    width: 800px;
+    font-size: 16px;
+}
+
+#left {
+    font-size: 14px;
+    width: 194px;
+    min-height: 400px;
+    float: left;
+    margin-bottom: 5px;
+}
+
+#left1 {
+    background-color: #F0FFF0;
+    margin-bottom: 2px;
+    margin-top: 2px;
+    opacity: 0.5;
+    border: thin silver solid;
+    border-radius: 10px;
+    padding: 2px 5px 5px 8px;
+}
+
+#left2 {
+    background-color: #F0FFF0;
+    margin-bottom: 2px;
+    margin-top: 2px;
+    opacity: 0.5;
+    border: thin solid silver;
+    border-radius: 10px;
+    padding: 2px 5px 5px 8px;
+}
+
+
+/*CSS for content*/
+
+#content {
+    width: 600px;
+    min-height: 400px;
+    color: blue;
+    font-weight: bold;
+    float: left;
+    margin: 1px 1px 1px 1px;
+    padding: 1px 1px 5px 1px;
+}
+
+#right {
+    /*clear: left;*/
+    width: 200px;
+    min-height: 400px;
+    float: right;
+    margin-bottom: 5px;
+}
+
+#footer {
+    height: 30px;
+    clear: both;
+    padding-top: 20px;
+    background-color: #66ffffff;
+    text-align: center;
+    font-size: 14px;
+    color: #000000;
+}
+
+.tenhoa {
+    text-align: center;
+    background-color: #F0FFF0;
+    font-weight: bold;
+    height: 15px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#hoa2 {
+    float: left;
+    margin-top: 5px;
+}
+
+#hoa3 {
+    float: right;
+    margin-top: 5px;
+}
+
+#hoa4 {
+    float: left;
+    margin-top: 5px;
+}
+
+#hoa5 {
+    float: right;
+    margin-top: 5px;
+}
+
+.bo {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.tenhoa {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+#videohoa,
+#youtubehoa {
+    width: 100%;
+    padding-top: 5px;
+    padding-left: 5px;
+    border-radius: 10px;
+}
+
+#videohoa video,
+#youtubehoa iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#HoVaTen {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#GioiTinh {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#NgheNghiep {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#HoaYeuThich {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+#GhiChu {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.tentruong {
+    float: left;
+    color: midnightblue;
+    width: 30%;
+    padding-left: 12.5%;
+}
+
+.hoten {
+    float: left;
+    width: 40%;
+    padding-bottom: 10px;
+}
+
+.ngaysinh {
+    float: left;
+    width: 40%;
+    padding-bottom: 10px;
+}
+
+.gioitinh {
+    float: left;
+    width: 40%;
+    padding-bottom: 10px;
+}
+
+.nghenghiep {
+    float: left;
+    width: 40%;
+    padding-bottom: 10px;
+}
+
+.hoatyeuthich {
+    float: left;
+    width: 40%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.ghichu {
+    float: left;
+    width: 40%;
+    padding-bottom: 10px;
+}

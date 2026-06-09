@@ -1,0 +1,34 @@
+#table {
+    border: black solid thin
+}
+
+#table th,
+td,
+tr {
+    border: darkseagreen thin solid;
+    width: 240px;
+    height: 90px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.btn {
+    width: 200px;
+    height: 70px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.chk {
+    width: 50px;
+    height: 50px;
+}
+
+.txt {
+    width: 180px;
+    height: 50px;
+    font-size: 30px;
+    font-weight: bold;
+}

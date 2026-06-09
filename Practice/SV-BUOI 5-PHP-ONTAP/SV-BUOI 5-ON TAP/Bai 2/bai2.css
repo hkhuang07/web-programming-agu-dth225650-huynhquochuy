@@ -1,0 +1,144 @@
+body {
+    background-color: silver;
+    padding: 5px;
+    font-family: Verdana;
+    font-size: 10pt;
+}
+
+#khungtrang {
+    width: 804px;
+    background-color: white;
+    margin: 0 auto;
+}
+
+#phantren {
+    height: 100px;
+}
+
+#phantren img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#phanmenungang {
+    height: 25px; /**/
+    background-color: #009933;
+    color: white;
+    text-align:center;
+}
+
+a.menungang {
+    font-weight: 5px ;
+    color: white;
+    text-decoration: none;
+    /**/margin: 0 5px ;
+}
+
+a.menungang:hover {
+    text-decoration: underline;
+}
+
+#phantrai {
+    width: 150px;
+    border-right: solid #009933;
+    float: left;
+    box-sizing: border-box;
+}
+
+.khungmenu{
+    padding:  5px;
+}
+
+.tieudemenu{
+    font-weight: bold;
+    text-align: center;
+    color: #009933;
+    border-bottom: dashed #009933;
+    margin-bottom: 5px;
+    padding-bottom: 3px;
+}
+
+.menu {
+    text-decoration: none;
+    color: darkblue;
+    display: block;
+    margin-left: 5px;
+    margin-right: 5px;
+    /*margin: 5px*/
+}
+
+.menu:hover{
+    background-color: aquamarine;
+    color: cadetblue;
+}
+
+#phangiua {
+    width: 500px;  
+    float: left;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+.bieumau{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.bieumau td {
+    padding: 5px;
+}
+
+.tieude{
+    text-align: center;
+    font-weight: bold;
+    color: #009933;
+}
+
+.canhgiua{
+    text-align: center;
+}
+
+#phanphai {
+    float: right;
+    width: 150px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.spgiamgia{
+    width: 140px;
+    border: solid #009933;
+    border-radius: 10px;
+    margin: 2px auto;
+    padding: 5px;
+    text-align: center;
+}
+
+.tenhang{
+    font-weight: bold;
+    color: darkblue;
+}
+
+.giagoc {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.giagiam {
+    font-weight: bold;
+    color: red;
+}
+
+.quangcao {
+    padding: 20px
+}
+
+#phanduoi {
+    clear: both;
+    text-align: center;
+    border-top: solid thin #009933;
+    margin-top: 10px;
+    padding-left: 15px;
+}
+

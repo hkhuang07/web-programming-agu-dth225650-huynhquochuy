@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <!--JavaScript Objects Methods-->
+    <h1>JavaScript Objects</h1>
+    <h2>Object Methods</h2>
+    <p>A method is a function definition stored as a property value.</p>
+    <p id="demo1"></p>
+    <script>
+        const person = {
+            firstName: "John",
+            lastName: "Doe",
+            id: 5566,
+            fullName: function () {
+                return this.firstName + " " + this.lastName;
+            }
+        };
+        document.getElementById("demo1").innerHTML = person.fullName();
+    </script>
+
+    <!-- JavaScript Objects Methods -->
+    <h1>JavaScript Objects</h1>
+    <h2>Object Methods</h2>
+    <p>A method is a function definition stored as a property value.</p>
+    <p id="demo2"></p>
+    <script>
+        const person1 = {
+            firstName: "John",
+            lastName: "Doe",
+            id: 5566,
+            fullName: () => {
+                return person1.firstName + " " + person1.lastName;
+            }
+        };
+        document.getElementById("demo2").innerHTML = person1.fullName();
+    </script>
+
+    <!-- Adding a Method -->
+    <h1>JavaScript Objects</h1>
+    <h2>Adding a Method</h2>
+    <p id="demo4"></p>
+    <script>
+        // Create an Object
+        const person3 = {
+            firstName: "John",
+            lastName: "Doe",
+            id: 5566,
+        };
+        // Add a Method
+        person3.name = function () {
+            return this.firstName + " " + this.lastName;
+        };
+        // Display Object Data
+        document.getElementById("demo4").innerHTML =
+            "My father is " + person3.name(); 
+    </script>
+
+    <!-- Adding a Method -->
+    <h1>JavaScript Objects</h1>
+
+    <p id="demo5"></p>
+
+    <script>
+        // Create an Object
+        const person5 = {
+            firstName: "John",
+            lastName: "Doe",
+            id: 5566,
+        };
+
+        // Add a Method
+        person5.name = function () {
+            return (this.firstName + " " + this.lastName).toUpperCase();
+        };
+
+        // Display Object Data
+        document.getElementById("demo5").innerHTML =
+            "My father is " + person5.name(); 
+    </script>
+
+
+</body>
+
+</html>

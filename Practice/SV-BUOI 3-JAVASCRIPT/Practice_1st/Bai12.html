@@ -1,0 +1,29 @@
+﻿<html>
+
+<head>
+    <script language="javascript">
+        window.onload = () => {
+            setTimeout("switchImage()", 3000);
+        }
+        var current = 1;
+        var numImg = 4;
+
+        function switchImage() {
+            current++;
+            //Replace image
+            document.images['myimage'].src = 'images/image' + current + '.jpg';
+            //Call function again 
+            if (current == numImg) {
+                current = 0;
+            }
+            setTimeout("switchImage()", 3000);
+        }
+    </script>
+</head>
+
+<body>
+    <img name="myimage" src="images/image1.jpg" />
+</body>
+
+
+</html>

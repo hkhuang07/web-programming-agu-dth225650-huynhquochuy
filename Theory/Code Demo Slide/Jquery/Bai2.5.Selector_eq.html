@@ -1,0 +1,25 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Tiêu đề</title>
+<script src="https://code.jquery.com/jquery-latest.js"></script>
+<script>
+$(function(){
+//tìm thẻ li là con thẻ ul. Trong đó chọn thẻ li thứ 3.
+//Lưu ý đánh số bắt đầu từ 0.
+    $('ul li:eq(3)').css('border','1px solid blue');
+});
+</script>
+</head>
+
+<body>
+    <ul>
+        <li>li thứ nhất</li>
+        <li>li thứ hai</li>
+        <li>li thứ ba</li>
+        <li>li thứ tư</li>
+        <li>li thứ năm</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Học javascript</title>
+</head>
+
+<body>
+    <div >Di chuột vào chữ Học javascript để xem kết quả</div>
+    <ul>
+        <li class="list">Li 1</li>
+        <li class="list">Li 2</li>
+        <li class="list">Li 3</li>
+        <li class="list">Li 4</li>
+        <li class="list">Li 5</li>
+        <li class="list">Li 6</li>
+        <li class="list">Li 7</li>
+    </ul>
+    <script type="text/javascript">
+        //chọn thẻ có class = list
+        var element = document.getElementsByClassName('list');
+        //Thêm sự kiện
+        for(i=0; i<element.length; i++){
+          	var j = i;
+            element[i].onclick = function (){
+            alert('Bạn vừa click vào thẻ ' + this.innerText);
+        };
+        }
+    </script>
+</body>
+
+</html>  

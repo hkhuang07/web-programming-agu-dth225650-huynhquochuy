@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>Học demo window</title>
+</head>
+
+<body>
+	<div>Click vào button để xem kết quả</div>
+	<button type="button" onclick="openW()">Mở cửa sổ</button>
+	<button type="button" onclick="resizeW()">Thay đổi kích cỡ</button>
+	<script type="text/javascript">
+		function openW() {
+			cs1 = window.open('', '', 'width=300,height=200');
+		}
+		function resizeW() {
+			cs1.resizeTo(500,700);
+            cs1.focus();
+		}
+	</script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+a.menu {
+    text-decoration: none;
+    text-align: center;
+    font-family: Arial;
+    font-size: 12pt;
+    font-weight: bold;
+    padding: 5px;
+    border-width: thin solid white;
+    display: block;
+    width: 150px;
+}
+
+a.menu:link {
+    color: aquamarine;
+    background-color: cadetblue;
+}
+
+a.menu:visited {
+    color: violet;
+    background-color: cadetblue;
+}
+
+a.menu:hover {
+    color: navy;
+    background-color: palegreen;
+}
+
+a.menu:active {
+    color: navy;
+    background-color: aquamarine;
+}
+
+a.navbar {
+    text-decoration: none;
+    text-align: center;
+    font-family: Arial;
+    font-size: 12pt;
+    font-weight: bold;
+    padding: 5px;
+    border-width: thin solid white;
+    width: 150px;
+}
+
+a.navbar:link {
+    color: aquamarine;
+    background-color: cadetblue;
+}
+
+a.navbar:visited {
+    color: violet;
+    background-color: cadetblue;
+}
+
+a.navbar:hover {
+    color: navy;
+    background-color: palegreen;
+}
+
+a.navbar:active {
+    color: navy;
+    background-color: aquamarine;
+}

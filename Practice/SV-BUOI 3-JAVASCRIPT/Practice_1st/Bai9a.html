@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Kiểm tra tính hợp lệ của mail</title>
+</head>
+
+<body>
+    <!--
+    Phải có ký tự @
+    Ký tự @ không nằm ở vị trí đầu
+    Phải có ít nhất một dấu . trong địa chỉ mail
+    Phải có ít nhất 1 ký tự giữa @ và dấu . cuối cùng
+    Phải có ít nhất một ký tự sau dấu . cuối cùng
+    Không có khoảng trắng trong địa chỉ mail
+    -->
+    <script>
+        function kiemTraEmail(the_email) {
+            var acon = the_email.indexOf("@");
+            var dot = the_email.lastIndexOf(".");
+            var space = the_email.indexOf(" ");
+            if ((acon < 1) || //There is no @ character or @ in first string (acong = 0)
+                (dot < acon + 1) || //There is no dot at last which after @
+                (dot == the_email.length - 1) || //The dot is in last string
+                (space != -1)) //There are have space
+            {
+                alert("Email is invalid");
+                return false;
+            } else {
+                alert("Email is valid");
+                return true;
+            }
+        }
+    </script>
+
+    <form action="#" method="POST" name="f" onsubmit="return kiemTraEmail(f.emailbox.value);">
+        <input type="text" name="emailbox" value="" placeholder="Nhập email">
+        <input type="submit" value="Gởi" />
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <!-- JavaScript Variables -->
+    <h1>JavaScript Variables</h1>
+    <h2>Creating a Variable</h2>
+    <p id="demo1"></p>
+
+    <script>
+        // Create and a Variable:
+        let car1 = "Fiat";
+        document.getElementById("demo1").innerHTML = "Car: " + car1;
+    </script>
+
+    <!-- JavaScript Objects -->
+    <h1>JavaScript Objects</h1>
+    <h2>Creating an Object</h2>
+    <p id="demo2"></p>
+    <script>
+        // Create an Object:
+        const car2 = { type: "Fiat", model: "500", color: "white" };
+        // Display Data from the Object:
+        document.getElementById("demo2").innerHTML =
+            "The car type is " + car.type;
+        document.getElementById("demo2").innerHTML +=
+            "<br>The car properties is: " + car2.type + " " + car2.model + " " + car2.color;
+    </script>
+
+    <!-- Creating JavaScript Object -->
+    <h1>Creating JavaScript Objects</h1>
+    <h2>Using an Object Literal</h2>
+    <p id="demo3"></p>
+    <script>
+        // Create an Object:
+        const person = { firstName: "John", lastName: "Doe", age: 50, eyeColor: "blue" };
+
+        // Display Data from the Object:
+        document.getElementById("demo3").innerHTML =
+            person.firstName + " is " + person.age + " years old.";
+    </script>
+
+    <!-- Using Object Constructor -->
+    <h1>Using Object Constructor</h1>
+    <p id="demo4"></p>
+    <script>
+        // Create an Object:
+        const person2 = new Object();
+        person2.firstName = "Jane";
+        person2.lastName = "Doe";
+        person2.age = 25;
+        person2.eyeColor = "green";
+
+        // Display Data from the Object:
+        document.getElementById("demo4").innerHTML =
+            person2.firstName + " is " + person2.age + " years old.";
+    </script>
+
+    <!--creating JavaScript Objects using Object Constructor-->
+    <h1>Creating JavaScript Objects</h1>
+    <h2>Using an Object Literal</h2>
+    <p id="demo5"></p>
+    <script>
+        // Create an empty Object
+        const person1 = {};
+
+        // Add Properties
+        person1.firstName = "John";
+        person1.lastName = "Doe";
+        person1.age = 50;
+        person1.eyeColor = "blue";
+
+        // Display Data from Object
+        document.getElementById("demo5").innerHTML =
+            person1.firstName + " is " + person1.age + " years old.";
+    </script>
+
+    <!-- Access Object Properties -->
+    <h1>Access Object Properties</h1>
+    <p id="demo6"></p>
+    <script>
+        // Create an Object:
+        const person3 = { firstName: "John", lastName: "Doe", age: 50, eyeColor: "blue" };
+        // Display Data from the Object:
+        document.getElementById("demo6").innerHTML =
+            person3.firstName + " is " + person3.age + " years old.";
+    </script>
+
+    <!-- Access Object Properties -->
+    <h1>Access Object Properties</h1>
+    <p id="demo7"></p>
+    <script>
+        // Create an Object:
+        const person4 = { firstName: "John", lastName: "Doe", age: 50, eyeColor: "blue" };
+        // Display Data from the Object:
+        document.getElementById("demo7").innerHTML =
+            person4["firstName"] + " is " + person4["age"] + " years old, his eye color is " + person4["eyeColor"] + ".";
+    </script>
+
+
+    <!-- JavaScript Objects -->
+    <h1>JavaScript Objects</h1>
+    <h2>Objects are Mutable</h2>
+    <p>Changes to a copy of an object will also change the original object:</p>
+    <p id="demo8"></p>
+    <script>
+        // Create an Object
+        const person5 = {
+            firstName: "John",
+            lastName: "Doe",
+            age: 50,
+            eyeColor: "blue"
+        };
+        // Try to create a Copy
+        const x = person5;
+        // This will change age in person !!!
+        x.age = 10;
+        document.getElementById("demo8").innerHTML =
+            person5.firstName + " is " + person5.age + " years old.";
+    </script>
+
+    <!-- JavaScript Object Properties -->
+    <h1>JavaScript Object Properties</h1>
+    <h2>Accessing a Property with an Expression</h2>
+    <p id="demo9"></p>
+    <script>
+        const person6 = {
+            firstName: "John",
+            lastName: "Doe",
+            age: 50
+        };
+        let x = "firstName";
+        let y = "age";
+        document.getElementById("demo9").innerHTML = person6[x] + " is " + person6[y] + " years old.";
+    </script>
+
+    <!-- JavaScript Object Properties -->
+    <h1>JavaScript Object Properties</h1>
+    <h2>Adding a new Property</h2>
+    <p id="demo10"></p>
+    <script>
+        const person7 = {
+            firstname: "John",
+            lastname: "Doe",
+            age: 50,
+            eyecolor: "blue"
+        };
+        person7.nationality = "English";
+        document.getElementById("demo10").innerHTML =
+            person7.firstname + " is " + person7.nationality + ".";
+    </script>
+
+    <!-- Default Object Properties -->
+    <h1>JavaScript Objects</h1>
+    <h2>Object Constructors</h2>
+    <p id="demo11"></p>
+    <script>
+        // Constructor function for Person objects
+        function Person(first, last, age, eye) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.eyeColor = eye;
+            this.nationality = "English";
+        }
+        // Create 2 Person objects
+        const myFather = new Person("John", "Doe", 50, "blue");
+        const myMother = new Person("Sally", "Rally", 48, "green");
+        // Display nationality
+        document.getElementById("demo11").innerHTML =
+            "My father is " + myFather.nationality + ". My mother is " + myMother.nationality; 
+    </script>
+
+    <!-- Delete Object Properties -->
+    <h1>JavaScript Object Properties</h1>
+    <h2>Deleting a Property</h2>
+
+    <p id="demo12"></p>
+
+    <script>
+        const person8 = {
+            firstname: "John",
+            lastname: "Doe",
+            age: 50,
+            eyecolor: "blue"
+        };
+        delete person8.age;
+        document.getElementById("demo12").innerHTML =
+            person8.firstname + " is " + person8.age + " years old.";
+    </script>
+
+    <!-- Nested Objects -->
+    <h1>JavaScript Objects</h1>
+    <h2>Nested Objects</h2>
+
+    <p id="demo13"></p>
+
+    <script>
+        const person9 = {
+            firstname: "John",
+            lastname: "Doe",
+            age: 50,
+            eyecolor: "blue",
+            address: {
+                street: "123 Main St",
+                city: "Anytown",
+                country: "USA"
+            }
+        };
+        document.getElementById("demo13").innerHTML =
+            person9.firstname + " lives at " + person9.address.street + ", " + person9.address.city + ", " + person9.address.country + ".";
+    </script>
+
+    <!-- Access Nested Objects -->
+    <h1>JavaScript Objects</h1>
+    <h2>Accessing Nested Objects</h2>
+
+    <p id="demo14"></p>
+
+    <script>
+        const person10 = {
+            firstname: "John",
+            lastname: "Doe",
+            age: 50,
+            eyecolor: "blue",
+            address: {
+                street: "123 Main St",
+                city: "Anytown",
+                country: "USA"
+            }
+        };
+        document.getElementById("demo14").innerHTML =
+            person10.firstname + " lives at " + person10["address"].street + ", " + person10["address"]["city"] + ", " + person10["address"]["country"] + ".";
+    </script>
+
+</body>
+
+</html>

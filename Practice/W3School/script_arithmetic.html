@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <!-- Adding -->
+    <h1>JavaScript Arithmetic</h1>
+    <h2>The + Operator</h2>
+    <p id="demo"></p>
+    <script>
+        let x = 5;
+        let y = 2;
+        let z = x + y;
+        document.getElementById("demo").innerHTML = x + " + " + y + " = " + z;
+    </script>
+
+    <!-- Subtracting -->
+    <h2>The - Operator</h2>
+    <p id="demo2"></p>
+    <script>
+        let a = 5;
+        let b = 2;
+        let c = a - b;
+        document.getElementById("demo2").innerHTML = a + " - " + b + " = " + c;
+    </script>
+
+    <!--Multiplying -->
+    <h2>The * Operator</h2>
+    <p id="demo3"></p>
+    <script>
+        let d = 5;
+        let e = 2;
+        let f = d * e;
+        document.getElementById("demo3").innerHTML = d + " * " + e + " = " + f;
+    </script>
+
+    <!-- Dividing -->
+    <h2>The / Operator</h2>
+    <p id="demo4"></p>
+    <script>
+        let g = 5;
+        let h = 2;
+        let i = g / h;
+        document.getElementById("demo4").innerHTML = g + " / " + h + " = " + i;
+    </script>
+
+    <!--Remainder -->
+    <h2>The % Operator</h2>
+    <p id="demo5"></p>
+    <script>
+        let j = 5;
+        let k = 2;
+        let l = j % k;
+        document.getElementById("demo5").innerHTML = j + " % " + k + " = " + l;
+    </script>
+
+    <!-- Incrementing -->
+    <h2>The ++ Operator</h2>
+    <p id="demo6"></p>
+    <script>
+        let m = 5;
+        m++;
+        document.getElementById("demo6").innerHTML = "After incrementing, m = " + m;
+    </script>
+
+    <!-- Decrementing -->
+    <h2>The -- Operator</h2>
+    <p id="demo7"></p>
+    <script>
+        let n = 5;
+        n--;
+        document.getElementById("demo7").innerHTML = "After decrementing, n = " + n;
+    </script>   
+
+    <!-- Exponentiation -->
+    <h2>The ** Operator</h2>
+    <p id="demo8"></p>
+    <script>
+        let o = 5;
+        let p = 2;
+        let q = o ** p;      
+        document.getElementById("demo8").innerHTML = o + " ** " + p + " = " + q;
+        let r = 4
+        let s = Math.pow(r, 3); // Using Math.pow for exponentiation
+        document.getElementById("demo8").innerHTML += "<br>" + r + " ^ 3 = " + s;
+    </script>
+
+    <!--Operator Precedence -->
+    <h2>Operator Precedence</h2>
+    <p id="demo9"></p>
+    <script>
+        let t = 5;
+        let u = 10;
+        let v = 2;
+        let w = t + u * v; // Multiplication has higher precedence than addition
+        document.getElementById("demo9").innerHTML = t + " + " + u + " * " + v + " = " + w;
+    </script>
+
+</body>
+
+</html>

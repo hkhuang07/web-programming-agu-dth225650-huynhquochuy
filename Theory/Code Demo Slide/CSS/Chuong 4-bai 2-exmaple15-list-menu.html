@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <style>
+            ul{
+                width: 160px;
+            }			
+            ul li{
+                height: 30px;           /*Cao 30px*/
+                line-height: 30px;      /*Cho chữ canh giữa 30px*/    
+                list-style: none;       /*Không hiển thị dấu chấm đầu menu*/
+                padding: 0px 10px;      /*đẩy nôi dung menu vào 10cm (trái + phải)*/
+                background: yellow;       /*màu nèn màu hồng*/
+                border: solid 1px red;  /*đường viền màu đỏ*/
+                border-bottom: none;    /*vì menu liền kề nhau nên border-bottom không cần*/
+                position: relative;     /*chọn làm khung*/
+            }
+            ul li:last-child{
+                border-bottom: solid 1px red;
+            }
+            ul li ul{
+                position: absolute;     
+                top: -1px;          /*cho ngang hàng với menu cha, vì menu cha có border - 1 nên ta phải trừ đi 1*/
+                right: -160px;      /*vì nàm ngoài khung và dài 250px nên là số âm 250px */
+                display: none;      /*Ban đầu sẽ không hiển thị*/
+            }
+            ul li:hover ul{
+                display: block;
+            }
+			a{
+				text-decoration: none;
+			}
+        </style>
+    </head>
+<body>
+    <ul>
+        <li>
+            <a href="#">Trang Chủ</a>
+        </li>
+        <li>
+            <a href="#">Tây Nam Bộ</a>
+            <ul>
+                <li>
+                    <a href="#">An Giang</a>
+                </li>
+                <li>
+                    <a href="#">Cần Thơ</a>
+                </li>
+				<li>
+                    <a href="#">Vĩnh Long</a>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Đông Nam Bộ</a>
+            <ul>
+                <li>
+                    <a href="#">TP HCM</a>
+                </li>
+                <li>
+                    <a href="#">Bình Dương</a>
+                </li>
+				 <li>
+                    <a href="#">Đồng Nai</a>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Nam Trung Bộ</a>
+            <ul>
+                <li>
+                    <a href="#">Khánh Hòa</a>
+                </li>
+                <li>
+                    <a href="#">Phú Yên</a>
+                </li>
+            </ul>
+        </li>
+    </ul>
+</body>
+</html>

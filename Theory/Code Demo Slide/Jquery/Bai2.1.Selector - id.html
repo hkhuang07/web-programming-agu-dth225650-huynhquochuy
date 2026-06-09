@@ -1,0 +1,28 @@
+﻿<!DOCTYPE HTML>
+<html>
+        <head>
+			<meta charset="utf-8">
+			<title>Tiêu đề</title>
+			<script
+				  src="https://code.jquery.com/jquery-3.7.1.min.js"
+				  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+				  crossorigin="anonymous">
+			</script>	
+			<script src="https://code.jquery.com/jquery-latest.js"></script>
+			<script>
+			$(function(){
+			//tìm thẻ html có id=”test” có định dạng css có đường kẻ 
+			//nét liền mảnh 1px màu blue
+				$('#test').css('border','1px solid blue');
+			});
+			</script>
+	</head>
+
+	<body>
+		<div id="test">div</div>
+		<p>p</p>
+		<div>
+			<p>p bên trong div</p>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,26 @@
+﻿<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Tiêu đề</title>
+		<script src="https://code.jquery.com/jquery-latest.js"></script>
+		<script>
+		$(function(){
+		   //chọn các phần tử li lớn hơn phần tử li thứ 3 tính từ cuối
+		   // gt là lớn hơn  
+		   //bắt đầu là 1  phần tử thứ 3 tính từ cuối là 2  lấy lớn hơn là 3, 4
+			$('ul li:gt(-3)').css('border','1px solid blue');
+		});
+		</script>
+	</head>
+
+	<body>
+		<ul>
+			<li>li 0</li>
+			<li>li 1</li>
+			<li>li 2</li>
+			<li>li 3</li>
+			<li>li 4</li>
+		</ul>
+	</body>
+</html>

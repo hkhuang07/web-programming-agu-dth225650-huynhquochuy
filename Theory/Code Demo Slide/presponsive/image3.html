@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, maximum-scale=1.0, initial-scale=1.0, user-scalable=no">
+
+  <style>
+        /* Hiển thị cho PC, nên tablet và SP sẽ ẩn */
+        @media only screen and (min-width: 1025px) {
+            .tablet, .sp {
+                display: none;
+            }
+        }
+
+        /* Hiển thị cho tablet, nên PC và SP sẽ ẩn */
+        @media only screen and (max-width:1024px) and (min-width: 641px) {
+            .sp, .pc {
+                display: none;
+            }
+        }
+
+        /* Hiển thị cho SP, nên tablet và PC sẽ ẩn */
+        @media only screen and (max-width: 640px) {
+            .pc, .tablet {
+                display: none;
+            }
+        }
+
+  </style>
+ </head>
+ <body>
+        <img src="h1.jpg" alt="" class="pc">
+        <img src="h2.jpg" alt="" class="tablet">
+        <img src="h3.jpg" alt="" class="sp">
+  </body>
+ </html>

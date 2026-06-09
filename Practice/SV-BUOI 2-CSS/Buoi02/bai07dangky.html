@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Buổi 2 Bài 7</title>
+    <meta charset="uft-8">
+    <link rel="stylesheet" type="text/css" href="style07.css">
+</head>
+
+<body>
+    <div id="main">
+
+        <div id="head">
+        </div>
+
+        <div id="head-link">
+            <div id="head-link2">
+                <a href="bai07.html">Trang chủ </a> &nbsp|Liên hệ &nbsp| &nbsp
+            </div>
+
+            <div id="head-link3">
+                <marquee onmouseover="this.stop();" onmouseout="this.start();" behavior="scroll" direction="left" scrollamount=5>
+                    Hoa tươi Long Xuyên kính chào quý khách, nhận đặt hoa cưới, sinh nhật, dịp lễ. Hân hạnh đươc phục vụ quý khách!
+                </marquee>
+            </div>
+        </div>
+
+        <div id="left">
+            <div id="left1">
+                <h3>Hoa Tươi Online</h3>
+                <ul>
+                    <li>Ý nghĩa các loài hoa</li>
+                    <li>Hoa cưới</li>
+                    <li>Hoa chúc mừng</li>
+                    <li>Hoa tình yêu</li>
+                    <li>Hoa lễ</li>
+                    <li><a href="bai07videoohoa.html">Video các loài hoa</a></li>
+                </ul>
+            </div>
+
+            <div id="left2">
+                <h3>Hỗ Trợ Khách Hàng</h3>
+                <ul>
+                    <li>Đăng nhập</li>
+                    <li><a href="bai07dangky.html">Đăng ký</a></li>
+                    <li>Góp ý</li>
+                </ul>
+            </div>
+
+            <div id="left3">
+                <iframe scrolling="no " frameborder="no " clocktype="html5 " style="overflow:hidden;border:0;margin:0;padding:0;width:200px;height:180px; " src="https://www.clocklink.com/html5embed.php?clock=042&timezone=ACST&color=pink&size=356&Title=&Message=&Target=&From=2025,1,1,0,0,0&Color=pink "></iframe>
+            </div>
+        </div>
+
+        <div id="content">
+            <div>
+                <h3>THÔNG TIN ĐĂNG KÝ</h3>
+            </div>
+            <div id="formmain">
+                <form action="#" method="post" align="center">
+                    <div id="HoVaTen">
+                        <div class="tentruong">Họ và Tên:</div>
+                        <div class="hoten">
+                            <input type="text " name="txtHoTen " /></td>
+                        </div>
+                    </div>
+
+                    <div id="NgaySinh">
+                        <div class="tentruong">Ngày sinh: </div>
+                        <div class="ngaysinh">
+                            <select name="cboNgay ">
+                                <option value="0 ">Ngày</option>
+                                <script type="text/javascript ">
+                                    for(var i=1;i<=31;i++)
+                                    {
+                                        document.write("<option value='"+i+"'>"+i+"</option>"); }
+                                </script>
+                            </select>
+
+                            <select name="cboThang">
+                                <option value="0">Tháng</option>
+                                <script type="text/javascript">
+                                    for(var i=1;i<=12;i++)
+                                    {
+                                        document.write("<option value='"+i+"'>"+i+"</option>");
+                                    }
+                                </script>
+                            </select>
+
+                            <select name="cboNam">
+                                <option value="0">Năm</option>
+                                <script type="text/javascript">
+                                    var today = new Date();
+                                    var nam = today.getFullYear();
+
+                                    for(var i=1980;i<=nam;i++)
+                                    {
+                                        document.write("<option value='"+i+"'>"+i+"</option>");
+                                    }
+                                </script>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="GioiTinh">
+                        <div class="tentruong">Giới tính</div>
+                        <div class="gioitinh">
+                            <input type="radio" checked="true" name="chkGioiTinh" value="0" />Nam
+                            <input type="radio" name="chkGioiTinh" value="1" />Nữ
+                        </div>
+                    </div>
+
+                    <div id="NgheNghiep">
+                        <div class="tentruong">Nghề nghiệp</div>
+                        <div class="nghenghiep">
+                            <select name="cboNgheNghiep">
+                                <option value="0">---Chọn---</option>
+                                <option value="1">Kỹ sư phần mềm</option>
+                                <option value="2">Lập trình viên</option>
+                                <option value="3">QA</option>
+                                <option value="4">Sale Product</option>
+                                <option value="5">Tester</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="HoaYeuThich">
+                        <div class="tentruong">Hoa yêu thích</div>
+                        <div class="hoatyeuthich">
+                            <input class="chkhoa" type="checkbox" checked="true" name="hoayt" value="1" />Hoa Lan
+                            <input class="chkhoa" type="checkbox" name="hoayt" value="2" />Hoa Hồng <br>
+                            <input class="chkhoa" type="checkbox" name="hoayt" value="3" /> Hoa Tulip
+                            <input class="chkhoa" type="checkbox" name="hoayt" value="4" />Hoa Cúc <br>
+                            <input class="chkhoa" type="checkbox" name="hoayt" value="5" />Hoa Ly
+                            <input class="chkhoa" type="checkbox" name="hoayt" value="6" />Hoa khác
+                        </div>
+                    </div>
+
+                    <div id="GhiChu">
+                        <div class="tentruong">Ghi chú</div>
+                        <div class="ghichu">
+                            <textarea name="txtGhiChu"></textarea>
+                        </div>
+                    </div>
+
+                    <div>
+                        <dvi colspan="2" align="center">
+                    </div>
+            </div>
+            </form>
+        </div>
+
+        <div id="right">
+            <img width="200px" src="../images/hoa8.jpg">
+        </div>
+
+        <div id="footer">
+            Bản quyền @Copyright; Công ty hoa tươi Long Xuyên - Email:
+            <a href="hoatuoilongxuyen@gmail.com">hoatuoilongxuyen@gmail.com</a>
+        </div>
+
+    </div>
+</body>
+
+</html>

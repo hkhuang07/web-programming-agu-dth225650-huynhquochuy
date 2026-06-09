@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Web Hoa Tươi</title>
+    <meta charset="uft-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        body {
+            margin: 0;
+        }
+        /*Format Header*/
+        
+        .header {
+            background-color: lightblue;
+            color: darkblue;
+            padding: 20px;
+            text-align: center;
+        }
+        /*Format Navigation Bar*/
+        
+        .topnav {
+            overflow: hidden;
+            background-color: aquamarine;
+        }
+        /*Format Navigation Link*/
+        
+        .topnav a {
+            float: left;
+            display: block;
+            color: darkblue;
+            text-align: middle;
+            padding: px 50px;
+            text-decoration: none;
+        }
+        /*Format color link when hover mouse*/
+        
+        .topnav a:hover {
+            background-color: lightskyblue;
+            color: blue;
+            font-weight: bold;
+        }
+        /*Create 3 Column For Web page body*/
+        
+        .column {
+            float: left;
+            width: 33.33%;
+            padding: 15px;
+        }
+        /*Clear different float after columns*/
+        
+        .row:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        /*Bố cục linh hoạt : 3 cột xếp chồng lên nhau thay vì cạnh nhau khi màn hình có chiều rộng dưới 600px */
+        
+        @media screen and (max-width:600px) {
+            .column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Web Hoa Tươi</h1>
+    </div>
+
+    <div class="topnav">
+        <a href="#">
+            <font face="Times New Roman" size="6" color=darkblue>Trang chủ |</font>
+        </a>
+        <a href="#">
+            <font face="Times New Roman" size="6" color=darkblue>Liên hệ |</font>
+        </a>
+        <a href="#">
+            <font face="Times New Roman" size="13" color=darkblue>
+                <marquee onmouseover="this.stop();" onmouseout="this.start();" behavior="scroll" direction="left" scrollamount=3>
+                    Hoa Tươi Long Xuyên, phường Đông Xuyên, Thành Phố Long Xuyên, tỉnh An Giang
+                </marquee>
+            </font>
+            <a>
+    </div>
+
+    <div class="row">
+        <h2>Hoa Tươi Online</h2>
+        <ul type="square">
+            <li><a href="#">Ý nghĩa các loài hoa</a></li>
+            <li><a href="#">Hoa Cưới</a></li>
+            <li><a href="#">Hoa Chức Năng</a></li>
+            <li><a href="#">Hoa Tình Yêu</a></li>
+            <li><a href="#">Hoa Sự Kiện</a></li>
+            <li><a href="#">Video Các Loài Hoa</a></li>
+        </ul>
+        <h2>Hỗ Trợ Khách Hàng</h2>
+        <ul type="square">
+            <li><a href="#">Đăng nhập</a></li>
+            <li><a href="#">Đăng ký</a></li>
+            <li><a href="#">Góp ý</a></li>
+        </ul>
+        <h2>Giải Trí</h2>
+        <ul type="square">
+            <li><a href="#">Xem bài</a></li>
+            <li><a href="#">Xem bói</a></li>
+            <li><a href="#">Chơi game</a></li>
+        </ul>
+        <h2>Đồng hồ</h2>
+        <iframe scrolling="no" frameborder="no" clocktype="html5" style="overflow:hidden;border:0;margin:0;padding:0;width:180px;height:150px;" src="https://www.clocklink.com/html5embed.php?clock=046&timezone=ACST&color=
+        blue&size=256&Title=&Message=&Target=&From=2021,1,1,0,0,0&Color=blue">
+        </iframe>
+    </div>
+
+
+    <div class="row">
+        <h2>Hoa Tươi Online</h2>
+        <ul type="square">
+            <li><a href="#">Ý nghĩa các loài hoa</a></li>
+            <li><a href="#">Hoa Cưới</a></li>
+            <li><a href="#">Hoa Chức Năng</a></li>
+            <li><a href="#">Hoa Tình Yêu</a></li>
+            <li><a href="#">Hoa Sự Kiện</a></li>
+            <li><a href="#">Video Các Loài Hoa</a></li>
+        </ul>
+        <h2>Hỗ Trợ Khách Hàng</h2>
+        <ul type="square">
+            <li><a href="#">Đăng nhập</a></li>
+            <li><a href="#">Đăng ký</a></li>
+            <li><a href="#">Góp ý</a></li>
+        </ul>
+        <h2>Giải Trí</h2>
+        <ul type="square">
+            <li><a href="#">Xem bài</a></li>
+            <li><a href="#">Xem bói</a></li>
+            <li><a href="#">Chơi game</a></li>
+        </ul>
+        <h2>Đồng hồ</h2>
+        <iframe scrolling="no" frameborder="no" clocktype="html5" style="overflow:hidden;border:0;margin:0;padding:0;width:180px;height:150px;" src="https://www.clocklink.com/html5embed.php?clock=046&timezone=ACST&color=
+        blue&size=256&Title=&Message=&Target=&From=2021,1,1,0,0,0&Color=blue">
+        </iframe>
+    </div>
+
+
+</body>
+
+</html>

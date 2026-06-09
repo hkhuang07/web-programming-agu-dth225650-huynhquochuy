@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Buổi 3 Bài 2</title>
+    <meta charset="utf-8">
+</head>
+
+<body>
+    <form name="f">Select background-color:
+        <select name="optBgColor" onclick="document.bgColor=f.optBgColor.value">
+        <script language="javascript">
+            var color = new Array('white', 'black', 'red', 'green', 'blue',
+                'magenta', 'yellow', 'cyan', 'aquamarine');
+            for (var i in color) {
+                document.write('<option value="' + color[i] + '">' +
+                    color[i] +
+                    '<option>');
+
+            }
+        </script>
+        
+        </select>
+    </form>
+
+</body>
+
+</html>

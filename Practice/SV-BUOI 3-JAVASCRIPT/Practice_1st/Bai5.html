@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Buổi 3 Bài 5</title>
+    <meta charset="utf-8">
+    <style>
+        #clock {
+            background-color: aquamarine;
+            color: steelblue;
+            width: 100px;
+        }
+    </style>
+    <script language="javascript">
+        function displayTime() {
+            var d = new Date();
+            var hours = d.getHours();
+            var minute = d.getMinutes();
+            var second = d.getSeconds();
+            var milisecond = d.getMilliseconds();
+
+            var s = (hours > 12) ? (hours - 12) : hours;
+            s += ((minute < 10) ? ':0' : ':') + minute;
+            s += ((second < 10) ? ':0' : ':') + second;
+            s += ':' + milisecond;
+            s += (hours > 12) ? ' PM' : ' AM';
+
+            document.getElementById('clock').innerHTML = s;
+
+            var t = setTimeout('displayTime()', 1)
+
+        }
+    </script>
+</head>
+
+<body onload="displayTime()">
+    <div id="clock">
+        <p id="clock"></p>
+    </div>
+</body>
+
+</html>

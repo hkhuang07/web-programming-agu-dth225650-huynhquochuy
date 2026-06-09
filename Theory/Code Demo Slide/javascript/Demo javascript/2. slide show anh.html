@@ -1,0 +1,30 @@
+﻿<html>
+	<head>
+		<script language="javascript">
+			
+			window.onload = function(){
+				setTimeout("switchImage()", 3000);
+			}
+			
+			var current = 1;
+			var numIMG = 6;
+			
+			function switchImage(){
+			  current++;
+			  // Thay thế hình
+			  document.images['myimage'].src ='images/image'+ current + '.jpg';
+			  // Gọi lại hàm nếu thõa đk			  
+			  if(current == numIMG){
+				current =0;
+			  }
+			  setTimeout("switchImage()", 3000);  
+			}
+			
+			
+			
+		</script>
+	</head>
+	<body>
+		<img name="myimage" src="images/image1.jpg" />
+	</body>
+</html>

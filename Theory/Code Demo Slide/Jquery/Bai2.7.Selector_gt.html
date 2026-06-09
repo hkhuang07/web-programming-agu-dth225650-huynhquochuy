@@ -1,0 +1,25 @@
+﻿<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Tiêu đề</title>
+		<script src="https://code.jquery.com/jquery-latest.js"></script>
+		<script>
+		$(function(){
+		//chọn các phần tử li có số thứ tự lớn hơn 1 -> chọn phần tử 2, 3, 4
+		//Lưu ý danh sách bắt đầu từ 0
+			$('ul li:gt(1)').css('border','1px solid blue');
+		});
+		</script>
+	</head>
+
+	<body>
+		<ul>
+			<li>li thứ nhất</li>
+			<li>li thứ hai</li>
+			<li>li thứ ba</li>
+			<li>li thứ tư</li>
+			<li>li thứ năm</li>
+		</ul>
+	</body>
+</html>

@@ -1,0 +1,58 @@
+﻿<html>
+
+<head>
+<title>Kiểm tra email hợp lệ</title>
+<script language="javascript">
+function IsEmailValid(FormName, ElemName){
+	var EmailOK = true
+	var Temp = ElemName
+	var AtSym = Temp.value.indexOf("@")
+	var Period = Temp.value.lastIndexOf(".")
+	var Space = Temp.value.indexOf(" ")
+	var Length = Temp.value.length - 1
+	
+	if ((AtSym < 1) || (Period <= AtSym + 1) || (Period == Length) || (Space != -1)){
+		EmailOK = false
+		alert("Vui lòng điền địa chỉ mail hợp lệ!")
+		Temp.focus()
+	}
+	return EmailOK;
+}
+function validateForm()
+{
+var x=document.forms["f"]["email"].value;
+var atpos=x.indexOf("@");
+var dotpos=x.lastIndexOf(".");
+if (atpos<1 || dotpos<atpos+2 || dotpos+2>=x.length)
+  {
+  alert("Not a valid e-mail address");
+  return false;
+  }
+}
+function ktemail(){
+	var s = f.email.value;
+	var acong = s.indexOf('@');
+	var daucham = s.lastIndexOf('.');
+	var khoangtrang = s.indexOf(' ');
+	if ((acong < 1) || 
+		(daucham<acong+1) || 
+		(daucham==s.length-1) || 
+		(khoangtrang != -1)){
+		alert('Email không hợp lệ!');
+		return false;
+	}
+	return true;
+}
+</script>
+</head>
+
+<body>
+
+<form name="f">
+	<p>Nhập địa chỉ email: <input type="text" name="email">
+	<input type="button" value="Kiểm tra email" onclick="ktemail();"></p>
+</form>
+
+</body>
+
+</html>

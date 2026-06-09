@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <!-- Assignment Operators -->
+    <h1>JavaScript Assignments</h1>
+    <h2>Simple Assignment</h2>
+    <h3>The = Operator</h3>
+    <p id="demo"></p>
+    <script>
+        let x = 10;
+        document.getElementById("demo").innerHTML = "Value of x="+x+" is: " + x;
+        let y = 10 + x;
+        document.getElementById("demo").innerHTML += "<br>Value of y + x is: " + y;
+    </script>
+
+    <!-- The += Operator -->
+    <h3>The += Operator</h3>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <script>
+        let a = 10;
+        a += 5;
+        document.getElementById("demo2").innerHTML = "Value of a="+10+" += 5 is: " + a;
+
+        let txt = "Hello";
+        txt += " World";
+        document.getElementById("demo3").innerHTML = "Value of txt=Hello" + " += ' World' is: " + txt;
+    </script>
+
+
+    <!-- The -= Operator -->
+    <h3>The -= Operator</h3>
+    <p id="demo4"></p>
+    <script>
+        let b = 10;
+        b -= 5;
+        document.getElementById("demo4").innerHTML = "Value of b="+10+" -= 5 is: " + b;
+    </script>
+
+    <!-- The *= Operator -->
+    <h3>The *= Operator</h3>
+    <p id="demo5"></p>
+    <script>
+        let c = 10;
+        c *= 5;
+        document.getElementById("demo5").innerHTML = "Value of c="+10+" *= 5 is: " + c;
+    </script>
+
+    <!-- The **= Operator -->
+    <h3>The **= Operator</h3>
+    <p id="demo7"></p>
+    <script>
+        let e = 10;
+        e **= 2;
+        document.getElementById("demo7").innerHTML = "Value of e="+10+" **= 2 is: " + e;
+    </script>
+
+    <!-- The %= Operator -->
+    <h3>The %= Operator</h3>
+    <p id="demo8"></p>
+    <script>
+        let f = 10;
+        f %= 3;
+        document.getElementById("demo8").innerHTML = "Value of f="+10+" %= 3 is: " + f;
+    </script>
+
+    <!--The <<= Operator -->
+    <h3>The <<= Operator</h3>
+    <p id="demo9"></p>
+    <script>
+        let g = -100;
+        g <<= 5;
+        document.getElementById("demo9").innerHTML = "Value of g="+(-100)+" <<= 5 is: " + g;
+    </script>
+
+    <!-- The >>= Operator -->
+    <h3>The >>= Operator</h3>
+    <p id="demo10"></p>
+    <script>
+        let h = -100;
+        h >>= 5;
+        document.getElementById("demo10").innerHTML = "Value of h="+(-100)+" >>= 5 is: " + h;
+    </script>
+
+    <!-- The >>>= Operator -->  
+    <h3>The >>>= Operator <h3>
+    <p id="demo11"></p>
+    <script>    
+        let i = -100;
+        i >>>= 5;
+        document.getElementById("demo11").innerHTML = "Value of i="+(-100)+" >>>= 5 is: " + i;
+    </script>
+
+    <!--The &= Operator -->
+    <h3>The &= Operator</h3>
+    <p id="demo12"></p>
+    <script>
+        let j = 100;
+        j &= 50;
+        document.getElementById("demo12").innerHTML = "Value of j="+100+" &= 50 is: " + j;
+    </script>
+
+    <!-- The |= Operator -->
+    <h3>The |= Operator</h3>
+    <p id="demo13"></p>
+    <script>
+        let k = 100;
+        k |= 50;
+        document.getElementById("demo13").innerHTML = "Value of k="+100+" |= 50 is: " + k;
+    </script>
+
+    <!-- The ^= Operator -->
+    <h3>The ^= Operator</h3>
+    <p id="demo14"></p>
+    <script>
+        let l = 100;
+        l ^= 50;
+        document.getElementById("demo14").innerHTML = "Value of l="+100+" ^= 50 is: " + l;
+    </script>
+
+    <!-- The &&= Operator -->
+    <h3>The &&= Operator</h3>
+    <p id="demo15"></p>
+    <script>
+        let m = true;
+        m &&= false;
+        document.getElementById("demo15").innerHTML = "Value of m="+true+" &&= false is: " + m;
+    </script>
+
+    <!-- The ||= Operator -->
+    <h3>The ||= Operator</h3>
+    <p id="demo16"></p>
+    <script>
+        let n = true;
+        n ||= false;
+        document.getElementById("demo16").innerHTML = "Value of n="+true+" ||= false is: " + n;
+    </script>
+
+    <!-- The ??= Operator -->
+    <h3>The ??= Operator</h3>
+    <p id="demo17"></p>
+    <script>
+        let o = null;
+        o ??= "default";
+        document.getElementById("demo17").innerHTML = "Value of o="+null+" ??= 'default' is: " + o;
+    </script>
+
+    <!--  -->
+
+</body>
+
+</html>

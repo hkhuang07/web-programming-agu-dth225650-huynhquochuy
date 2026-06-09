@@ -1,0 +1,9 @@
+p{
+	color: red; 
+	font-size: 60px;			
+}
+div{
+	color: yellow;
+	font-size: 100px;
+	border: 2px solid green;
+}

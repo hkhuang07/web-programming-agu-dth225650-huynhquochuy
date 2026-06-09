@@ -1,0 +1,52 @@
+table {
+    border: 5px groove aquamarine;
+    padding: 1px;
+}
+
+th,
+td {
+    border: thin solid #10eeab;
+    padding: 5px;
+}
+
+tr.head {
+    color: navy;
+    font-weight: bold;
+    text-align: center;
+    background-color: lightskyblue;
+}
+
+tr.odd {
+    background-color: palegreen;
+}
+
+tr.even {
+    background-color: powderblue;
+}
+
+table#table02 {
+    border: 1px solid pink;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table#table02 td {
+    border: 1px solid pink;
+    text-align: left;
+    padding: 10;
+}
+
+table#table02 th {
+    border: 1px solid pink;
+    text-align: left;
+    padding: 10;
+}
+
+table#table02 tr:nth-child(odd) {
+    background-color: lightseagreen;
+    color: midnightblue;
+}
+
+table#table02 tr:nth-child(even) {
+    background-color: lightgreen;
+}

@@ -1,0 +1,110 @@
+#khungtrang {
+    width: 1024px;                   
+    margin: auto;
+    font-family: Verdana ;      /**/
+    font-size:  10pt;           /**/
+    color: darkblue;
+    border: solid thin darkblue ;
+    box-shadow: 0 0 10px gray; /**/
+}
+
+#phantren {
+    height: 100px;
+}
+
+/**/
+#phantren img {
+    width: 100%;
+    height: 100px;
+}
+
+#cottrai {
+    float: left;
+    background-color: #3579cf;
+    height: 600px;
+    width: 160px;
+    padding: 5px 0; /**/
+}
+
+a.menu {
+    text-decoration: none;    /**/
+    background-color: white;
+    border: dotted thin darkblue;
+    display: block;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 5px;
+    
+}
+
+a.menu:hover {
+    background-color: lavender;
+    border: solid thin magenta;
+}
+
+#cotgiua {
+    float: left;
+    width: 500px;
+    /*border: solid red thick;*/
+}
+
+.bieumau {
+
+    width: 450px;
+    border: 0;
+    margin: auto;
+    padding: 10px;
+    font-family: verdana;
+    font-weight: 11pt;
+    color: #330099;
+    /*border: solid red thick;*/
+
+}
+
+#cotphai {
+    float: right;
+    width: 350px;
+    margin-left: 10px;
+    /*border: solid red thick;*/
+
+}
+
+.thongbao {
+    border: thin solid silver;
+    border-radius: 10px;
+    box-shadow: 0 0 8px lightblue;
+    background: url('module_bg.JPG')repeat-x;
+    margin: 5px;
+    padding: 5px;
+}
+
+.tieude{
+    text-align: left;
+    font-weight: bold;
+    border-bottom: thin silver;
+    padding-bottom: 3px ;
+}
+
+.ngaydang {
+    text-align: right ;
+    font-weight: silver ;
+    font-size: 8pt;
+}
+
+.noidung {
+    text-align: justify;
+}
+
+.email {
+    text-align: right;
+    font-style: italic;
+    font-weight: 8pt;
+}
+
+#phanduoi {
+    clear: both;
+    height: 40px;
+    text-align: center;
+    border-top: solid 5px #3579cf;
+    padding-top: 10px;
+}
